@@ -1,0 +1,25 @@
+{
+  "name": "goit-js-hw-04",
+  "version": "1.0.0",
+  "description": "GoIT JS fundamentals homework 04",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write \"**/*.{js,html,json,md}\"",
+    "format:check": "prettier --check \"**/*.{js,html,json,md}\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MariaPaschevska/goit-js-hw-04.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MariaPaschevska/goit-js-hw-04/issues"
+  },
+  "homepage": "https://github.com/MariaPaschevska/goit-js-hw-04#readme",
+  "devDependencies": {
+    "prettier": "^3.9.6"
+  }
+}
